@@ -1,0 +1,44 @@
+.custom-radio {
+    display: flex;
+
+    &__field:hover+.custom-radio__label .custom-radio__inner .custom-radio__text,
+    &__field:focus-visible+.custom-radio__label .custom-radio__inner .custom-radio__text {
+        text-decoration: underline;
+        text-underline-offset: 3px;
+    }
+
+    &__field:checked+.custom-radio__label .custom-radio__inner {
+        color: $color-blue-charcoa;
+    }
+
+    &__label {
+        display: flex;
+        cursor: pointer;
+    }
+
+    &__inner {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: $color-mischka;
+
+        svg {
+            @include vp-767 {
+                width: 20px;
+                height: 20px;
+            }
+        }
+
+        span {
+            @include vp-767 {
+                display: none;
+                gap: 20px;
+            }
+        }
+    }
+
+    &__text {
+        font-size: 18px;
+        line-height: 26px;
+    }
+}

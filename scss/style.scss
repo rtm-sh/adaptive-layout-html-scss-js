@@ -1,0 +1,20 @@
+/* Global */
+/* ------------------------------------ */
+@import "global/_normalize";
+@import "global/_fonts";
+@import "global/_variables";
+@import "global/_mixins";
+@import "global/_reboot";
+@import "global/_container";
+@import "global/_visually-hidden";
+
+/* Blocks */
+/* ------------------------------------ */
+@import "blocks/_overlay";
+@import "blocks/_header";
+@import "blocks/_header-menu";
+@import "blocks/_categories";
+@import "blocks/_custom-checkbox";
+@import "blocks/_news";
+@import "blocks/_custom-radio";
+@import "blocks/_news-card";

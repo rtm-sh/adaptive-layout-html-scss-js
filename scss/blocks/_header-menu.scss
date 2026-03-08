@@ -1,0 +1,319 @@
+.header-menu {
+    padding: 180px 20px 20px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    min-height: 720px;
+    display: none;
+    border-top: $color-rhino;
+    z-index: 1001;
+
+    @include vp-1023 {
+        padding: 80px 20px 20px;
+        min-height: 620px;
+    }
+
+    @include vp-767 {
+        padding: 40px 0 20px;
+        min-height: 609px;
+    }
+
+    &__wrapper {
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        flex-grow: 1;
+        gap: 90px;
+
+        @media (max-width: 1370px) {
+            gap: 20px;
+        }
+
+        @include vp-1023 {
+            gap: 60px;
+        }
+
+        @include vp-767 {
+            flex-direction: column;
+            gap: 39px;
+        }
+    }
+
+    &__inner {
+        display: flex;
+        gap: 90px;
+
+        @media (max-width: 1370px) {
+            gap: 30px;
+        }
+
+        @include vp-1023 {
+            flex-direction: column;
+            gap: 119px;
+        }
+
+        @include vp-767 {
+            gap: 40px;
+        }
+    }
+
+    &__left-list {
+        margin: 0;
+        padding: 0;
+        list-style-type: none;
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        width: 350px;
+
+        @media (max-width: 1150px) {
+            width: 270px;
+        }
+
+        @include vp-1023 {
+            width: 280px;
+            gap: 35px;
+        }
+
+        @include vp-767 {
+            gap: 20px;
+            width: 100%;
+        }
+    }
+
+    &__left-item {
+        display: flex;
+    }
+
+    &__left-link {
+        font-size: 24px;
+        line-height: 28px;
+        letter-spacing: 0.02em;
+        color: $color-white-50;
+        text-transform: uppercase;
+
+        @media (max-width: 1150px) {
+            font-size: 18px;
+        }
+
+        @include vp-1023 {
+            font-size: 20px;
+            line-height: 24px;
+        }
+
+        @include vp-767 {
+            font-size: 16px;
+            line-height: 20px;
+        }
+
+        &:hover {
+            color: $color-white;
+        }
+
+        &:focus-visible {
+            color: $color-white;
+            outline: none;
+        }
+    }
+
+    &__soon-list {
+        margin: 0;
+        padding: 0;
+        list-style-type: none;
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        width: 350px;
+
+        @media (max-width: 1370px) {
+            width: 300px;
+        }
+
+        @media (max-width: 1150px) {
+            width: 270px;
+        }
+
+        @include vp-1023 {
+            width: 190px;
+            gap: 35px;
+        }
+
+        @include vp-767 {
+            width: 100%;
+            gap: 20px;
+        }
+    }
+
+    &__soon-item {
+        display: flex;
+    }
+
+    &__soon-heading {
+        font-size: 24px;
+        line-height: 28px;
+        letter-spacing: 0.02em;
+        color: $color-white-50;
+        text-transform: uppercase;
+
+        @include vp-1023 {
+            font-size: 20px;
+            line-height: 24px;
+        }
+
+        @include vp-767 {
+            font-size: 16px;
+            line-height: 20px;
+        }
+
+        &:hover {
+            color: $color-white;
+        }
+
+        &:focus-visible {
+            color: $color-white;
+            outline: none;
+        }
+    }
+
+    &__soon-link {
+        font-size: 18px;
+        line-height: 26px;
+        color: $color-white-50;
+
+        @include vp-1023 {
+            font-size: 14px;
+            line-height: 20px;
+        }
+
+        @include vp-767 {
+            font-size: 14px;
+            line-height: 20px;
+        }
+
+        &:hover {
+            color: $color-white;
+        }
+
+        &:focus-visible {
+            color: $color-white;
+            outline: none;
+        }
+    }
+
+    &__right-list {
+        margin: 0;
+        padding: 0;
+        list-style-type: none;
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        width: 350px;
+
+        @include vp-1023 {
+            width: 280px;
+            gap: 35px;
+        }
+
+        @include vp-767 {
+            width: 100%;
+            gap: 20px;
+        }
+    }
+
+    &__right-item {
+        display: flex;
+    }
+
+    &__right-link {
+        font-size: 18px;
+        line-height: 26px;
+        color: $color-white-50;
+
+        @include vp-1023 {
+            font-size: 14px;
+            line-height: 20px;
+        }
+
+        &:hover {
+            color: $color-white;
+        }
+
+        &:focus-visible {
+            color: $color-white;
+            outline: none;
+        }
+    }
+
+    &__choose-link {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        display: none;
+
+        @include vp-767 {
+            display: flex;
+        }
+    }
+
+    &__choose-text {
+        font-size: 16px;
+        line-height: 20px;
+        letter-spacing: 0.02em;
+        text-transform: uppercase;
+        color: $color-white;
+    }
+
+    &__choose-icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: $color-white;
+    }
+
+    &__social-list {
+        margin: 0;
+        padding: 0;
+        list-style-type: none;
+        display: flex;
+        flex-direction: column;
+        gap: 60px;
+        position: absolute;
+        top: 50%;
+        right: 50px;
+        transform: translateY(-50%);
+
+        @include vp-1023 {
+            gap: 50px;
+            right: 20px;
+        }
+    }
+
+    &__social-item {
+        display: flex;
+    }
+
+    &__social-link {
+        display: flex;
+
+        &:hover {
+            .header-menu__social-icon {
+                color: $color-ecru-white;
+            }
+        }
+
+        &:focus-visible {
+            outline: none;
+            
+            .header-menu__social-icon {
+                color: $color-ecru-white;
+            }
+        }
+    }
+
+    &__social-icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: $color-trout;
+    }
+}
